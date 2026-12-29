@@ -40,6 +40,14 @@
       "source": "coreyhaines31/marketingskills",
       "sourceType": "github"
     },
+    "anti-ai-writing": {
+      "commit": "1c6e909c975b15d80f6ffcb0e2b60904b7da6656",
+      "computedHash": "270a52d856d57d721ff603f9921915fafa4aa7ebcad0ddfc8ece2b57258cb264",
+      "installMode": "copy",
+      "skillPath": "anti-ai-writing/SKILL.md",
+      "source": "artemnovitckii/content-skills",
+      "sourceType": "github"
+    },
     "aso": {
       "commit": "47035bbd89c1b472dc54c011189d234d68e9c234",
       "computedHash": "2aabff32e193e20ad45d64312905e6d852df36f7e7e766883de980b209fb28fa",
@@ -158,6 +166,14 @@
       "installMode": "copy",
       "skillPath": "skills/directory-submissions/SKILL.md",
       "source": "coreyhaines31/marketingskills",
+      "sourceType": "github"
+    },
+    "dumbify": {
+      "commit": "1c6e909c975b15d80f6ffcb0e2b60904b7da6656",
+      "computedHash": "d8a51da68b01bb8bf90e6406d0d7908c8a3dc657f8fef8659d673dce3d879566",
+      "installMode": "copy",
+      "skillPath": "dumbify/SKILL.md",
+      "source": "artemnovitckii/content-skills",
       "sourceType": "github"
     },
     "emails": {
@@ -416,12 +432,28 @@
       "source": "coreyhaines31/marketingskills",
       "sourceType": "github"
     },
+    "storytelling": {
+      "commit": "1c6e909c975b15d80f6ffcb0e2b60904b7da6656",
+      "computedHash": "8aba256b68ed1458e6423f44b7827b4bfe1a4489fce094d28cb3b05fb668c63b",
+      "installMode": "copy",
+      "skillPath": "storytelling/SKILL.md",
+      "source": "artemnovitckii/content-skills",
+      "sourceType": "github"
+    },
     "video": {
       "commit": "47035bbd89c1b472dc54c011189d234d68e9c234",
       "computedHash": "b57cfe02c3223e4cae063161021e9b9643bb9399c3989ee1228cbdfeb3a7d871",
       "installMode": "copy",
       "skillPath": "skills/video/SKILL.md",
       "source": "coreyhaines31/marketingskills",
+      "sourceType": "github"
+    },
+    "viral-hooks": {
+      "commit": "1c6e909c975b15d80f6ffcb0e2b60904b7da6656",
+      "computedHash": "ab152437d62b4588dc1b9443f0a05bcde600f1b4c83e6a27b8606997be6858a4",
+      "installMode": "copy",
+      "skillPath": "viral-hooks/SKILL.md",
+      "source": "artemnovitckii/content-skills",
       "sourceType": "github"
     }
   },
